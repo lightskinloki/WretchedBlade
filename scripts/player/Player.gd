@@ -118,6 +118,7 @@ func _ready() -> void:
 func set_room_bounds(w_tiles: int, h_tiles: int) -> void:
 	_room_w_px = float(w_tiles * 16)
 	_room_h_px = float(h_tiles * 16)
+	_prev_position = global_position
 	print("[PLAYER] room bounds set: %dx%d tiles → %.0fx%.0f px" % [w_tiles, h_tiles, _room_w_px, _room_h_px])
 
 func _record_hex_holds(timestamp: float) -> void:
@@ -217,7 +218,8 @@ func _physics_process(delta: float) -> void:
 	# Prints when move_and_slide imparts a large unexpected velocity change,
 	# which is the signature of a physics stacking launch off enemy bodies.
 	var vel_delta := (velocity - pre_slide_vel).length()
-	if vel_delta > 400.0:
+	var is_normal_landing := is_on_floor() and pre_slide_vel.y > 0.0 and velocity.y == 0.0
+	if vel_delta > 400.0 and not is_normal_landing:
 		print("[PHYSICS] Velocity spike after move_and_slide: pre=", pre_slide_vel.round(),
 			" post=", velocity.round(), " delta=", snapped(vel_delta, 0.1),
 			" pos=", global_position.round(),

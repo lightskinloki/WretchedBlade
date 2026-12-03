@@ -1376,4 +1376,3 @@ static func _draw_map_gear_ring(img: Image, cx: int, cy: int, radius: int, col: 
 		var py := cy + int(sin(rad) * float(r_out))
 		if px >= 0 and px < w and py >= 0 and py < h:
 			img.set_pixel(px, py, img.get_pixel(px, py).lerp(col, 0.6))
-

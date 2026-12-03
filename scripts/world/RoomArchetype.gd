@@ -203,7 +203,6 @@ static func get_available_portal_slots(archetype: int) -> Array[PortalSlot]:
 # Phase B: builds walkable path between all portals, then adds archetype character.
 # Portals array elements are PortalData objects; available_slots are PortalSlot defs.
 static func apply_skeleton(grid: Array, archetype: int, rng: RandomNumberGenerator, w: int, h: int, portals: Array = [], available_slots: Array[PortalSlot] = [], complexity: float = 0.5) -> void:
-	_connect_portal_floors(grid, _get_portal_anchors(portals, available_slots, w, h), w, h)
 	match archetype:
 		Archetype.GUARD_POST:     _skeleton_guard_post(grid, rng, w, h, portals, available_slots, complexity)
 		Archetype.BRIDGE_SPAN:    _skeleton_bridge_span(grid, rng, w, h, portals, available_slots, complexity)
@@ -215,6 +214,7 @@ static func apply_skeleton(grid: Array, archetype: int, rng: RandomNumberGenerat
 		Archetype.QUARRY:         _skeleton_quarry(grid, rng, w, h, portals, available_slots, complexity)
 		Archetype.BOSS_ARENA:     _skeleton_boss_arena(grid, rng, w, h, portals, available_slots, complexity)
 		_:                        _skeleton_guard_post(grid, rng, w, h, portals, available_slots, complexity)
+	_connect_portal_floors(grid, _get_portal_anchors(portals, available_slots, w, h), w, h)
 
 # ── Portal anchor extraction ───────────────────────────────────────────────────
 static func _get_portal_anchors(portals: Array, available_slots: Array[PortalSlot], w: int, h: int) -> Array[Vector2i]:

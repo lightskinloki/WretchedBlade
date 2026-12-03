@@ -86,6 +86,8 @@ func _physics_process(delta: float) -> void:
 					if p.has_method("take_damage"):
 						print("[DAMAGE] Nullman pulse hitting player at distance ", global_position.distance_to(p.global_position))
 						p.take_damage(PULSE_DAMAGE)
+			_is_idle = true
+			_idle_timer = IDLE_TIME
 		return
 
 	# ── Proximity detection ───────────────────────────────────────────────────
