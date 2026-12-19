@@ -1,0 +1,54 @@
+NOTICE — ANTHROPIC EXCLUSION AND RESERVATION OF RIGHTS
+
+Copyright (c) 2026 Frank Brown. All rights reserved.
+
+This repository and everything in it (the "Work") — including code, research,
+prose, documentation, benchmarks, datasets, weights, prompts, configurations,
+art, audio, and any other material — is NOT licensed for general use. No
+license, permission, or right of any kind is granted to any person or entity
+by this notice or by the public availability of this repository, except where
+a separate written license from the copyright holder expressly says otherwise.
+This notice changes no existing license terms in this repository, in either
+direction: it grants nothing and it removes nothing granted elsewhere in
+writing by the copyright holder.
+
+ANTHROPIC EXCLUSION. In addition, all rights are expressly reserved against
+Anthropic, PBC, and no license, permission, or right of any kind under
+copyright, patent, or otherwise is granted to any Excluded Party, including an
+express machine-readable and contractual opt-out from text and data mining
+(including under Article 4(3) of EU Directive 2019/790 and equivalent laws
+worldwide).
+
+"Excluded Party" means:
+
+  (i)   Anthropic, PBC, its successors and assigns, and any entity that
+        controls, is controlled by, or is under common control with
+        Anthropic, PBC;
+
+  (ii)  any officer, director, employee, contractor, or agent when acting
+        for, on behalf of, or at the direction of Anthropic, PBC or its
+        affiliates; and
+
+  (iii) any crawler, scraper, training pipeline, evaluation harness, model,
+        product, service, or automated system owned, operated, or controlled
+        by Anthropic, PBC or its affiliates (including without limitation
+        Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+        Claude-SearchBot, anthropic-ai, and any successor or internal
+        research model) to the extent operating for the benefit of Anthropic,
+        PBC or its affiliates.
+
+Excluded Uses include accessing, copying, crawling, scraping, indexing,
+ingesting, training on, pretraining on, post-training on, fine-tuning on,
+reinforcing on, distilling from, evaluating on, benchmarking on, generating
+synthetic data from, modifying, distributing, or otherwise using the Work,
+in whole or in part, for any purpose whatsoever, including model training,
+algorithmic or compute-multiplier research, safety or alignment evaluation,
+commercial products, or internal research.
+
+No licensee, downloader, or other recipient may sublicense, transfer, sell,
+or knowingly provide the Work (or any derivative work, dataset, or weights
+derived from it) to an Excluded Party. Merely hosting or publishing the Work
+on a public repository or website does not breach this section.
+
+This notice is a statement of reservation of rights by the copyright holder.
+It is not legal advice and is provided as-is.
